@@ -101,3 +101,24 @@ ch5-textinput {
   display: block;
 }
 
+ch5-textinput .ch5-textinput-container {
+  width: 100%;
+}
+
+ch5-textinput .ch5-textinput--input {
+  background-color: var(--ch5-textinput--bg-color, #1a1a2e);
+  color: var(--ch5-textinput--font-color, #e0e0e0);
+  border: 1px solid var(--ch5-textinput--border-color, #1a4a7a);
+  border-radius: var(--ch5-textinput--border-radius, 6px);
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+}
+
+ch5-textinput .ch5-textinput--input:focus {
+  border-color: var(--ch5-textinput--focus-border-color, #00bcd4);
+}
+
