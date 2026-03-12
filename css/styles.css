@@ -1,0 +1,103 @@
+/* AV Control Panel Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #00bcd4;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+header p {
+  color: #888;
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+.panel {
+  background-color: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 12px;
+  padding: 32px;
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Individual control sections */
+.control-section {
+  background-color: #0f3460;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.control-section h2 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #00bcd4;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #1a4a7a;
+  padding-bottom: 8px;
+}
+
+.signal-info {
+  font-size: 0.75rem;
+  color: #888;
+  margin-top: 8px;
+}
+
+/* CH5 Button customisation */
+ch5-button {
+  --ch5-button--default-bg-color: #00bcd4;
+  --ch5-button--default-font-color: #fff;
+  --ch5-button--hover-bg-color: #0097a7;
+  --ch5-button--selected-bg-color: #e91e63;
+  --ch5-button--border-radius: 6px;
+  width: 100%;
+  display: block;
+}
+
+/* CH5 Slider customisation */
+ch5-slider {
+  --ch5-slider--track-color: #1a4a7a;
+  --ch5-slider--thumb-color: #00bcd4;
+  --ch5-slider--range-color: #00bcd4;
+  width: 100%;
+  display: block;
+}
+
+/* CH5 Text Input customisation */
+ch5-textinput {
+  --ch5-textinput--bg-color: #1a1a2e;
+  --ch5-textinput--font-color: #e0e0e0;
+  --ch5-textinput--border-color: #1a4a7a;
+  --ch5-textinput--focus-border-color: #00bcd4;
+  --ch5-textinput--border-radius: 6px;
+  width: 100%;
+  display: block;
+}
+

@@ -1,0 +1,11 @@
+{
+  "name": "html-av-control-panel",
+  "version": "1.0.0",
+  "description": "AV Control Panel built with Crestron CH5 Library",
+  "scripts": {
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "@crestron/ch5-crcomlib": "2.17.2"
+  }
+}

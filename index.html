@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AV Control Panel</title>
+
+    <!--
+      Crestron CH5 CrComLib
+      Install via: npm install
+      The library is located at:
+        node_modules/@crestron/ch5-crcomlib/build_bundles/umd/cr-com-lib.js
+    -->
+    <script src="node_modules/@crestron/ch5-crcomlib/build_bundles/umd/cr-com-lib.js"></script>
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>AV Control Panel</h1>
+      <p>Crestron CH5 HTML5 UI</p>
+    </header>
+
+    <main class="panel">
+
+      <!-- ──────────────────────────────────────────────
+           DIGITAL CONTROL — Button
+           Sends:    digital pulse → signal "d_in"
+           Receives: digital state  ← signal "d_out"
+      ─────────────────────────────────────────────── -->
+      <section class="control-section">
+        <h2>Digital — Button</h2>
+
+        <ch5-button
+          id="btn-digital"
+          label="Toggle"
+          sendeventonclick="d_in"
+          receivestateselected="d_out"
+          type="default"
+        ></ch5-button>
+
+        <p class="signal-info">Send: <strong>d_in</strong> &nbsp;|&nbsp; Receive: <strong>d_out</strong></p>
+      </section>
+
+      <!-- ──────────────────────────────────────────────
+           ANALOG CONTROL — Slider
+           Sends:    analog value → signal "a_in"
+           Receives: analog value ← signal "a_out"
+      ─────────────────────────────────────────────── -->
+      <section class="control-section">
+        <h2>Analog — Slider</h2>
+
+        <ch5-slider
+          id="slider-analog"
+          sendeventonchange="a_in"
+          receivestatevalue="a_out"
+          min="0"
+          max="65535"
+          step="1"
+          value="0"
+        ></ch5-slider>
+
+        <p class="signal-info">Send: <strong>a_in</strong> &nbsp;|&nbsp; Receive: <strong>a_out</strong></p>
+      </section>
+
+      <!-- ──────────────────────────────────────────────
+           SERIAL CONTROL — Text Input
+           Sends:    serial string → signal "s_in"
+           Receives: serial string ← signal "s_out"
+      ─────────────────────────────────────────────── -->
+      <section class="control-section">
+        <h2>Serial — Text Input</h2>
+
+        <ch5-textinput
+          id="textinput-serial"
+          sendeventonchange="s_in"
+          receivestatevalue="s_out"
+          placeholder="Type a message…"
+        ></ch5-textinput>
+
+        <p class="signal-info">Send: <strong>s_in</strong> &nbsp;|&nbsp; Receive: <strong>s_out</strong></p>
+      </section>
+
+    </main>
+  </body>
+</html>
